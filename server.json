@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.schrodinger01/espcost-mcp",
+  "title": "ESP Cost Pricing Calculator",
+  "description": "Verified USD prices for Klaviyo, Mailchimp, Omnisend, Brevo, MailerLite, ActiveCampaign, and Kit.",
+  "repository": {
+    "url": "https://github.com/schrodinger01/espcost-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://espcost.com/api/mcp"
+    }
+  ]
+}
