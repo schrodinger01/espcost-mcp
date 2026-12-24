@@ -8,7 +8,7 @@ Read-only MCP server for verified USD email marketing prices.
 - Auth: none
 - Protocol: JSON-RPC 2.0 (`2025-06-18`, `2025-03-26`, `2024-11-05`)
 
-The server prices Klaviyo, Mailchimp, Omnisend, Brevo, MailerLite, ActiveCampaign, and Kit from official public USD rate cards. Quotes sort by monthly cost.
+The server prices Klaviyo, Mailchimp, Omnisend, Brevo, MailerLite, ActiveCampaign, Kit, Flodesk, and Constant Contact from official public USD rate cards. Quotes sort by monthly cost.
 
 ## Tools
 
