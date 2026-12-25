@@ -1,5 +1,7 @@
 # espcost-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-schrodinger01-espcost-mcp-f331cc62/badge.svg)](https://www.tensorblock.co/mcp/servers/github-schrodinger01-espcost-mcp-f331cc62)
+
 Read-only MCP server for verified USD email marketing prices.
 
 - Endpoint: https://espcost.com/api/mcp
